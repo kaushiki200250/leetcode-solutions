@@ -1,21 +1,53 @@
 {
   "problems": {
     "two-sum": {
-      "id": "1",
-      "title": "Two Sum",
-      "slug": "two-sum",
       "difficulty": "Easy",
+      "firstSolved": 1797519132000,
+      "id": "1",
+      "langs": {
+        "cpp": {
+          "file": "two-sum.cpp",
+          "hash": "72b10b747455e389839e303b2e6ddc3e066b9ac40ed056717b8bc7a1156c5055",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797519132000,
+      "path": "0001-two-sum",
+      "slug": "two-sum",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "14.1 MB",
+          "memoryPct": 73.63840000000009,
+          "runtime": "43 ms",
+          "runtimePct": 25.750000000000007,
+          "submissionId": 2219223365,
+          "ts": 1797519132000
+        }
+      ],
       "tags": [
         "Array",
         "Hash Table"
       ],
-      "path": "0001-two-sum",
-      "firstSolved": 1797519132000,
-      "lastSolved": 1797519132000,
+      "title": "Two Sum"
+    },
+    "concatenation-of-array": {
+      "id": "1929",
+      "title": "Concatenation of Array",
+      "slug": "concatenation-of-array",
+      "difficulty": "Easy",
+      "tags": [
+        "Array",
+        "Simulation"
+      ],
+      "path": "1929-concatenation-of-array",
+      "firstSolved": 1797519587000,
+      "lastSolved": 1797519587000,
       "langs": {
         "cpp": {
-          "hash": "72b10b747455e389839e303b2e6ddc3e066b9ac40ed056717b8bc7a1156c5055",
-          "file": "two-sum.cpp",
+          "hash": "bfbdfb5890a345f64d2eaedaf1a6720ac713fd4f5b957676aca183c874a286cb",
+          "file": "concatenation-of-array.cpp",
           "label": "C++"
         }
       },
@@ -23,17 +55,17 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "43 ms",
-          "memory": "14.1 MB",
-          "runtimePct": 25.750000000000007,
-          "memoryPct": 73.63840000000009,
-          "ts": 1797519132000,
-          "submissionId": 2219223365
+          "runtime": "0 ms",
+          "memory": "16.6 MB",
+          "runtimePct": 100,
+          "memoryPct": 88.81930000000001,
+          "ts": 1797519587000,
+          "submissionId": 2219228296
         }
       ]
     }
   },
   "activity": {
-    "2026-12-17": 1
+    "2026-12-17": 2
   }
 }
