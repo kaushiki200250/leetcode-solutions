@@ -126,6 +126,38 @@
       ],
       "title": "Remove Duplicates from Sorted Array"
     },
+    "search-in-rotated-sorted-array": {
+      "difficulty": "Medium",
+      "firstSolved": 1797587267000,
+      "id": "33",
+      "langs": {
+        "cpp": {
+          "file": "search-in-rotated-sorted-array.cpp",
+          "hash": "c9e307ba9f12c4220bb1897bce071179b1fafde931ba96e4a50ff17ba28e2965",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797587267000,
+      "path": "0033-search-in-rotated-sorted-array",
+      "slug": "search-in-rotated-sorted-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "15.1 MB",
+          "memoryPct": 76.7176,
+          "runtime": "1 ms",
+          "runtimePct": 8.158199999999994,
+          "submissionId": 2219740716,
+          "ts": 1797587267000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Search in Rotated Sorted Array"
+    },
     "two-sum": {
       "difficulty": "Easy",
       "firstSolved": 1797519132000,
@@ -158,22 +190,23 @@
       ],
       "title": "Two Sum"
     },
-    "search-in-rotated-sorted-array": {
-      "id": "33",
-      "title": "Search in Rotated Sorted Array",
-      "slug": "search-in-rotated-sorted-array",
+    "rotate-array": {
+      "id": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
       "difficulty": "Medium",
       "tags": [
         "Array",
-        "Binary Search"
+        "Math",
+        "Two Pointers"
       ],
-      "path": "0033-search-in-rotated-sorted-array",
-      "firstSolved": 1797587267000,
-      "lastSolved": 1797587267000,
+      "path": "0189-rotate-array",
+      "firstSolved": 1797587526000,
+      "lastSolved": 1797587526000,
       "langs": {
         "cpp": {
-          "hash": "c9e307ba9f12c4220bb1897bce071179b1fafde931ba96e4a50ff17ba28e2965",
-          "file": "search-in-rotated-sorted-array.cpp",
+          "hash": "d08afca6443087fb735af75defb2e9aa50b9da6969a426794b987dfd3eb8f51e",
+          "file": "rotate-array.cpp",
           "label": "C++"
         }
       },
@@ -181,18 +214,18 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "15.1 MB",
-          "runtimePct": 8.158199999999994,
-          "memoryPct": 76.7176,
-          "ts": 1797587267000,
-          "submissionId": 2219740716
+          "runtime": "3 ms",
+          "memory": "263.5 MB",
+          "runtimePct": 76.4631,
+          "memoryPct": 46.15570000000001,
+          "ts": 1797587526000,
+          "submissionId": 2219743474
         }
       ]
     }
   },
   "activity": {
     "2026-12-17": 2,
-    "2026-12-18": 4
+    "2026-12-18": 5
   }
 }
