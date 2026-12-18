@@ -32,6 +32,37 @@
       ],
       "title": "Concatenation of Array"
     },
+    "consecutive-characters": {
+      "difficulty": "Easy",
+      "firstSolved": 1797584127000,
+      "id": "1446",
+      "langs": {
+        "cpp": {
+          "file": "consecutive-characters.cpp",
+          "hash": "4d023ddc262a77a33debaf8a7414b04091c91f02f4aea5627a952fd748f84f5d",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797584127000,
+      "path": "1446-consecutive-characters",
+      "slug": "consecutive-characters",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.4 MB",
+          "memoryPct": 78.71130000000001,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2219706663,
+          "ts": 1797584127000
+        }
+      ],
+      "tags": [
+        "String"
+      ],
+      "title": "Consecutive Characters"
+    },
     "max-consecutive-ones": {
       "difficulty": "Easy",
       "firstSolved": 1797583903000,
@@ -127,21 +158,22 @@
       ],
       "title": "Two Sum"
     },
-    "consecutive-characters": {
-      "id": "1446",
-      "title": "Consecutive Characters",
-      "slug": "consecutive-characters",
-      "difficulty": "Easy",
+    "search-in-rotated-sorted-array": {
+      "id": "33",
+      "title": "Search in Rotated Sorted Array",
+      "slug": "search-in-rotated-sorted-array",
+      "difficulty": "Medium",
       "tags": [
-        "String"
+        "Array",
+        "Binary Search"
       ],
-      "path": "1446-consecutive-characters",
-      "firstSolved": 1797584127000,
-      "lastSolved": 1797584127000,
+      "path": "0033-search-in-rotated-sorted-array",
+      "firstSolved": 1797587267000,
+      "lastSolved": 1797587267000,
       "langs": {
         "cpp": {
-          "hash": "4d023ddc262a77a33debaf8a7414b04091c91f02f4aea5627a952fd748f84f5d",
-          "file": "consecutive-characters.cpp",
+          "hash": "c9e307ba9f12c4220bb1897bce071179b1fafde931ba96e4a50ff17ba28e2965",
+          "file": "search-in-rotated-sorted-array.cpp",
           "label": "C++"
         }
       },
@@ -149,18 +181,18 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "9.4 MB",
-          "runtimePct": 100,
-          "memoryPct": 78.71130000000001,
-          "ts": 1797584127000,
-          "submissionId": 2219706663
+          "runtime": "1 ms",
+          "memory": "15.1 MB",
+          "runtimePct": 8.158199999999994,
+          "memoryPct": 76.7176,
+          "ts": 1797587267000,
+          "submissionId": 2219740716
         }
       ]
     }
   },
   "activity": {
     "2026-12-17": 2,
-    "2026-12-18": 3
+    "2026-12-18": 4
   }
 }
