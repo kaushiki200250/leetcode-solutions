@@ -126,6 +126,39 @@
       ],
       "title": "Remove Duplicates from Sorted Array"
     },
+    "rotate-array": {
+      "difficulty": "Medium",
+      "firstSolved": 1797587526000,
+      "id": "189",
+      "langs": {
+        "cpp": {
+          "file": "rotate-array.cpp",
+          "hash": "d08afca6443087fb735af75defb2e9aa50b9da6969a426794b987dfd3eb8f51e",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797587526000,
+      "path": "0189-rotate-array",
+      "slug": "rotate-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "263.5 MB",
+          "memoryPct": 46.15570000000001,
+          "runtime": "3 ms",
+          "runtimePct": 76.4631,
+          "submissionId": 2219743474,
+          "ts": 1797587526000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Math",
+        "Two Pointers"
+      ],
+      "title": "Rotate Array"
+    },
     "search-in-rotated-sorted-array": {
       "difficulty": "Medium",
       "firstSolved": 1797587267000,
@@ -190,23 +223,22 @@
       ],
       "title": "Two Sum"
     },
-    "rotate-array": {
-      "id": "189",
-      "title": "Rotate Array",
-      "slug": "rotate-array",
-      "difficulty": "Medium",
+    "richest-customer-wealth": {
+      "id": "1672",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "difficulty": "Easy",
       "tags": [
         "Array",
-        "Math",
-        "Two Pointers"
+        "Matrix"
       ],
-      "path": "0189-rotate-array",
-      "firstSolved": 1797587526000,
-      "lastSolved": 1797587526000,
+      "path": "1672-richest-customer-wealth",
+      "firstSolved": 1797588108000,
+      "lastSolved": 1797588108000,
       "langs": {
         "cpp": {
-          "hash": "d08afca6443087fb735af75defb2e9aa50b9da6969a426794b987dfd3eb8f51e",
-          "file": "rotate-array.cpp",
+          "hash": "d201acd4629c5a85929443c27207b50344a484f3b7537c735b3668789ddcaef3",
+          "file": "richest-customer-wealth.cpp",
           "label": "C++"
         }
       },
@@ -214,18 +246,18 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "3 ms",
-          "memory": "263.5 MB",
-          "runtimePct": 76.4631,
-          "memoryPct": 46.15570000000001,
-          "ts": 1797587526000,
-          "submissionId": 2219743474
+          "runtime": "0 ms",
+          "memory": "11.3 MB",
+          "runtimePct": 100,
+          "memoryPct": 45.214,
+          "ts": 1797588108000,
+          "submissionId": 2219749386
         }
       ]
     }
   },
   "activity": {
     "2026-12-17": 2,
-    "2026-12-18": 5
+    "2026-12-18": 6
   }
 }
