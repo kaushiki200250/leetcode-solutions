@@ -1,5 +1,37 @@
 {
   "problems": {
+    "concatenation-of-array": {
+      "difficulty": "Easy",
+      "firstSolved": 1797519587000,
+      "id": "1929",
+      "langs": {
+        "cpp": {
+          "file": "concatenation-of-array.cpp",
+          "hash": "bfbdfb5890a345f64d2eaedaf1a6720ac713fd4f5b957676aca183c874a286cb",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797519587000,
+      "path": "1929-concatenation-of-array",
+      "slug": "concatenation-of-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "16.6 MB",
+          "memoryPct": 88.81930000000001,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2219228296,
+          "ts": 1797519587000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Simulation"
+      ],
+      "title": "Concatenation of Array"
+    },
     "two-sum": {
       "difficulty": "Easy",
       "firstSolved": 1797519132000,
@@ -32,22 +64,22 @@
       ],
       "title": "Two Sum"
     },
-    "concatenation-of-array": {
-      "id": "1929",
-      "title": "Concatenation of Array",
-      "slug": "concatenation-of-array",
+    "remove-duplicates-from-sorted-array": {
+      "id": "26",
+      "title": "Remove Duplicates from Sorted Array",
+      "slug": "remove-duplicates-from-sorted-array",
       "difficulty": "Easy",
       "tags": [
         "Array",
-        "Simulation"
+        "Two Pointers"
       ],
-      "path": "1929-concatenation-of-array",
-      "firstSolved": 1797519587000,
-      "lastSolved": 1797519587000,
+      "path": "0026-remove-duplicates-from-sorted-array",
+      "firstSolved": 1797581111000,
+      "lastSolved": 1797581111000,
       "langs": {
         "cpp": {
-          "hash": "bfbdfb5890a345f64d2eaedaf1a6720ac713fd4f5b957676aca183c874a286cb",
-          "file": "concatenation-of-array.cpp",
+          "hash": "5a55936b0d844b635d6d987f9ed745183fe36855f9aab96283f8a1f151fe58c6",
+          "file": "remove-duplicates-from-sorted-array.cpp",
           "label": "C++"
         }
       },
@@ -56,16 +88,17 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "16.6 MB",
+          "memory": "22.4 MB",
           "runtimePct": 100,
-          "memoryPct": 88.81930000000001,
-          "ts": 1797519587000,
-          "submissionId": 2219228296
+          "memoryPct": 74.34960000000001,
+          "ts": 1797581111000,
+          "submissionId": 2219677444
         }
       ]
     }
   },
   "activity": {
-    "2026-12-17": 2
+    "2026-12-17": 2,
+    "2026-12-18": 1
   }
 }
