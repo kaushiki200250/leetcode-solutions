@@ -32,6 +32,37 @@
       ],
       "title": "Concatenation of Array"
     },
+    "max-consecutive-ones": {
+      "difficulty": "Easy",
+      "firstSolved": 1797583903000,
+      "id": "485",
+      "langs": {
+        "cpp": {
+          "file": "max-consecutive-ones.cpp",
+          "hash": "d7d30d644ecc52e9b43d2b07fb8165bb9117c5cc87e5b5391cd0c53af4ef9923",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797583903000,
+      "path": "0485-max-consecutive-ones",
+      "slug": "max-consecutive-ones",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "50.1 MB",
+          "memoryPct": 53.05399999999998,
+          "runtime": "40 ms",
+          "runtimePct": 0.8255000000000015,
+          "submissionId": 2219704348,
+          "ts": 1797583903000
+        }
+      ],
+      "tags": [
+        "Array"
+      ],
+      "title": "Max Consecutive Ones"
+    },
     "remove-duplicates-from-sorted-array": {
       "difficulty": "Easy",
       "firstSolved": 1797581111000,
@@ -96,21 +127,21 @@
       ],
       "title": "Two Sum"
     },
-    "max-consecutive-ones": {
-      "id": "485",
-      "title": "Max Consecutive Ones",
-      "slug": "max-consecutive-ones",
+    "consecutive-characters": {
+      "id": "1446",
+      "title": "Consecutive Characters",
+      "slug": "consecutive-characters",
       "difficulty": "Easy",
       "tags": [
-        "Array"
+        "String"
       ],
-      "path": "0485-max-consecutive-ones",
-      "firstSolved": 1797583903000,
-      "lastSolved": 1797583903000,
+      "path": "1446-consecutive-characters",
+      "firstSolved": 1797584127000,
+      "lastSolved": 1797584127000,
       "langs": {
         "cpp": {
-          "hash": "d7d30d644ecc52e9b43d2b07fb8165bb9117c5cc87e5b5391cd0c53af4ef9923",
-          "file": "max-consecutive-ones.cpp",
+          "hash": "4d023ddc262a77a33debaf8a7414b04091c91f02f4aea5627a952fd748f84f5d",
+          "file": "consecutive-characters.cpp",
           "label": "C++"
         }
       },
@@ -118,18 +149,18 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "40 ms",
-          "memory": "50.1 MB",
-          "runtimePct": 0.8255000000000015,
-          "memoryPct": 53.05399999999998,
-          "ts": 1797583903000,
-          "submissionId": 2219704348
+          "runtime": "0 ms",
+          "memory": "9.4 MB",
+          "runtimePct": 100,
+          "memoryPct": 78.71130000000001,
+          "ts": 1797584127000,
+          "submissionId": 2219706663
         }
       ]
     }
   },
   "activity": {
     "2026-12-17": 2,
-    "2026-12-18": 2
+    "2026-12-18": 3
   }
 }
