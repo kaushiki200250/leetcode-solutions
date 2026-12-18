@@ -32,6 +32,38 @@
       ],
       "title": "Concatenation of Array"
     },
+    "remove-duplicates-from-sorted-array": {
+      "difficulty": "Easy",
+      "firstSolved": 1797581111000,
+      "id": "26",
+      "langs": {
+        "cpp": {
+          "file": "remove-duplicates-from-sorted-array.cpp",
+          "hash": "5a55936b0d844b635d6d987f9ed745183fe36855f9aab96283f8a1f151fe58c6",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797581111000,
+      "path": "0026-remove-duplicates-from-sorted-array",
+      "slug": "remove-duplicates-from-sorted-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "22.4 MB",
+          "memoryPct": 74.34960000000001,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2219677444,
+          "ts": 1797581111000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Remove Duplicates from Sorted Array"
+    },
     "two-sum": {
       "difficulty": "Easy",
       "firstSolved": 1797519132000,
@@ -64,22 +96,21 @@
       ],
       "title": "Two Sum"
     },
-    "remove-duplicates-from-sorted-array": {
-      "id": "26",
-      "title": "Remove Duplicates from Sorted Array",
-      "slug": "remove-duplicates-from-sorted-array",
+    "max-consecutive-ones": {
+      "id": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
       "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Two Pointers"
+        "Array"
       ],
-      "path": "0026-remove-duplicates-from-sorted-array",
-      "firstSolved": 1797581111000,
-      "lastSolved": 1797581111000,
+      "path": "0485-max-consecutive-ones",
+      "firstSolved": 1797583903000,
+      "lastSolved": 1797583903000,
       "langs": {
         "cpp": {
-          "hash": "5a55936b0d844b635d6d987f9ed745183fe36855f9aab96283f8a1f151fe58c6",
-          "file": "remove-duplicates-from-sorted-array.cpp",
+          "hash": "d7d30d644ecc52e9b43d2b07fb8165bb9117c5cc87e5b5391cd0c53af4ef9923",
+          "file": "max-consecutive-ones.cpp",
           "label": "C++"
         }
       },
@@ -87,18 +118,18 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "22.4 MB",
-          "runtimePct": 100,
-          "memoryPct": 74.34960000000001,
-          "ts": 1797581111000,
-          "submissionId": 2219677444
+          "runtime": "40 ms",
+          "memory": "50.1 MB",
+          "runtimePct": 0.8255000000000015,
+          "memoryPct": 53.05399999999998,
+          "ts": 1797583903000,
+          "submissionId": 2219704348
         }
       ]
     }
   },
   "activity": {
     "2026-12-17": 2,
-    "2026-12-18": 1
+    "2026-12-18": 2
   }
 }
