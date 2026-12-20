@@ -158,6 +158,38 @@
       ],
       "title": "Remove Duplicates from Sorted Array"
     },
+    "remove-element": {
+      "difficulty": "Easy",
+      "firstSolved": 1797756773000,
+      "id": "27",
+      "langs": {
+        "cpp": {
+          "file": "remove-element.cpp",
+          "hash": "ece70786335bc935fcbd52a0332f494c859da2b07374c063d94760261955df0c",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797756773000,
+      "path": "0027-remove-element",
+      "slug": "remove-element",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.8 MB",
+          "memoryPct": 24.383500000000005,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2221078377,
+          "ts": 1797756773000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers"
+      ],
+      "title": "Remove Element"
+    },
     "richest-customer-wealth": {
       "difficulty": "Easy",
       "firstSolved": 1797588108000,
@@ -319,22 +351,23 @@
       ],
       "title": "Two Sum"
     },
-    "remove-element": {
-      "id": "27",
-      "title": "Remove Element",
-      "slug": "remove-element",
-      "difficulty": "Easy",
+    "maximum-subarray": {
+      "id": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Two Pointers"
+        "Divide and Conquer",
+        "Dynamic Programming"
       ],
-      "path": "0027-remove-element",
-      "firstSolved": 1797756773000,
-      "lastSolved": 1797756773000,
+      "path": "0053-maximum-subarray",
+      "firstSolved": 1797759119000,
+      "lastSolved": 1797759119000,
       "langs": {
         "cpp": {
-          "hash": "ece70786335bc935fcbd52a0332f494c859da2b07374c063d94760261955df0c",
-          "file": "remove-element.cpp",
+          "hash": "dbdda043234c371645734e122f89c9ba869773b6426a1ffd01b9b2c0fb973bae",
+          "file": "maximum-subarray.cpp",
           "label": "C++"
         }
       },
@@ -343,11 +376,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "11.8 MB",
+          "memory": "71.7 MB",
           "runtimePct": 100,
-          "memoryPct": 24.383500000000005,
-          "ts": 1797756773000,
-          "submissionId": 2221078377
+          "memoryPct": 21.76590000000003,
+          "ts": 1797759119000,
+          "submissionId": 2221095622
         }
       ]
     }
@@ -355,6 +388,6 @@
   "activity": {
     "2026-12-17": 2,
     "2026-12-18": 6,
-    "2026-12-20": 3
+    "2026-12-20": 4
   }
 }
