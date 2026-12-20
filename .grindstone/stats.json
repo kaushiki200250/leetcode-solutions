@@ -94,6 +94,38 @@
       ],
       "title": "Max Consecutive Ones"
     },
+    "product-of-array-except-self": {
+      "difficulty": "Medium",
+      "firstSolved": 1797754952000,
+      "id": "238",
+      "langs": {
+        "cpp": {
+          "file": "product-of-array-except-self.cpp",
+          "hash": "5e64c2c7d63c4d1d5b609c34508309e2a0ca0d6f1343ece26a937b8d29f3f0e3",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797754952000,
+      "path": "0238-product-of-array-except-self",
+      "slug": "product-of-array-except-self",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "40.1 MB",
+          "memoryPct": 73.0633,
+          "runtime": "2 ms",
+          "runtimePct": 61.1648,
+          "submissionId": 2221064827,
+          "ts": 1797754952000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Product of Array Except Self"
+    },
     "remove-duplicates-from-sorted-array": {
       "difficulty": "Easy",
       "firstSolved": 1797581111000,
@@ -255,22 +287,22 @@
       ],
       "title": "Two Sum"
     },
-    "product-of-array-except-self": {
-      "id": "238",
-      "title": "Product of Array Except Self",
-      "slug": "product-of-array-except-self",
-      "difficulty": "Medium",
+    "running-sum-of-1d-array": {
+      "id": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "difficulty": "Easy",
       "tags": [
         "Array",
         "Prefix Sum"
       ],
-      "path": "0238-product-of-array-except-self",
-      "firstSolved": 1797754952000,
-      "lastSolved": 1797754952000,
+      "path": "1480-running-sum-of-1d-array",
+      "firstSolved": 1797755422000,
+      "lastSolved": 1797755422000,
       "langs": {
         "cpp": {
-          "hash": "5e64c2c7d63c4d1d5b609c34508309e2a0ca0d6f1343ece26a937b8d29f3f0e3",
-          "file": "product-of-array-except-self.cpp",
+          "hash": "76ab89c011e1a5be328d34fcc7355aa3c5bcc56455237b2e2005cf59e71f6329",
+          "file": "running-sum-of-1d-array.cpp",
           "label": "C++"
         }
       },
@@ -278,12 +310,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "40.1 MB",
-          "runtimePct": 61.1648,
-          "memoryPct": 73.0633,
-          "ts": 1797754952000,
-          "submissionId": 2221064827
+          "runtime": "0 ms",
+          "memory": "12.5 MB",
+          "runtimePct": 100,
+          "memoryPct": 37.646299999999975,
+          "ts": 1797755422000,
+          "submissionId": 2221068266
         }
       ]
     }
@@ -291,6 +323,6 @@
   "activity": {
     "2026-12-17": 2,
     "2026-12-18": 6,
-    "2026-12-20": 1
+    "2026-12-20": 2
   }
 }
