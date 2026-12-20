@@ -223,6 +223,38 @@
       ],
       "title": "Rotate Array"
     },
+    "running-sum-of-1d-array": {
+      "difficulty": "Easy",
+      "firstSolved": 1797755422000,
+      "id": "1480",
+      "langs": {
+        "cpp": {
+          "file": "running-sum-of-1d-array.cpp",
+          "hash": "76ab89c011e1a5be328d34fcc7355aa3c5bcc56455237b2e2005cf59e71f6329",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797755422000,
+      "path": "1480-running-sum-of-1d-array",
+      "slug": "running-sum-of-1d-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "12.5 MB",
+          "memoryPct": 37.646299999999975,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2221068266,
+          "ts": 1797755422000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Running Sum of 1d Array"
+    },
     "search-in-rotated-sorted-array": {
       "difficulty": "Medium",
       "firstSolved": 1797587267000,
@@ -287,22 +319,22 @@
       ],
       "title": "Two Sum"
     },
-    "running-sum-of-1d-array": {
-      "id": "1480",
-      "title": "Running Sum of 1d Array",
-      "slug": "running-sum-of-1d-array",
+    "remove-element": {
+      "id": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
       "difficulty": "Easy",
       "tags": [
         "Array",
-        "Prefix Sum"
+        "Two Pointers"
       ],
-      "path": "1480-running-sum-of-1d-array",
-      "firstSolved": 1797755422000,
-      "lastSolved": 1797755422000,
+      "path": "0027-remove-element",
+      "firstSolved": 1797756773000,
+      "lastSolved": 1797756773000,
       "langs": {
         "cpp": {
-          "hash": "76ab89c011e1a5be328d34fcc7355aa3c5bcc56455237b2e2005cf59e71f6329",
-          "file": "running-sum-of-1d-array.cpp",
+          "hash": "ece70786335bc935fcbd52a0332f494c859da2b07374c063d94760261955df0c",
+          "file": "remove-element.cpp",
           "label": "C++"
         }
       },
@@ -311,11 +343,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "12.5 MB",
+          "memory": "11.8 MB",
           "runtimePct": 100,
-          "memoryPct": 37.646299999999975,
-          "ts": 1797755422000,
-          "submissionId": 2221068266
+          "memoryPct": 24.383500000000005,
+          "ts": 1797756773000,
+          "submissionId": 2221078377
         }
       ]
     }
@@ -323,6 +355,6 @@
   "activity": {
     "2026-12-17": 2,
     "2026-12-18": 6,
-    "2026-12-20": 2
+    "2026-12-20": 3
   }
 }
