@@ -126,6 +126,38 @@
       ],
       "title": "Remove Duplicates from Sorted Array"
     },
+    "richest-customer-wealth": {
+      "difficulty": "Easy",
+      "firstSolved": 1797588108000,
+      "id": "1672",
+      "langs": {
+        "cpp": {
+          "file": "richest-customer-wealth.cpp",
+          "hash": "d201acd4629c5a85929443c27207b50344a484f3b7537c735b3668789ddcaef3",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797588108000,
+      "path": "1672-richest-customer-wealth",
+      "slug": "richest-customer-wealth",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.3 MB",
+          "memoryPct": 45.214,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2219749386,
+          "ts": 1797588108000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Matrix"
+      ],
+      "title": "Richest Customer Wealth"
+    },
     "rotate-array": {
       "difficulty": "Medium",
       "firstSolved": 1797587526000,
@@ -223,22 +255,22 @@
       ],
       "title": "Two Sum"
     },
-    "richest-customer-wealth": {
-      "id": "1672",
-      "title": "Richest Customer Wealth",
-      "slug": "richest-customer-wealth",
-      "difficulty": "Easy",
+    "product-of-array-except-self": {
+      "id": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Matrix"
+        "Prefix Sum"
       ],
-      "path": "1672-richest-customer-wealth",
-      "firstSolved": 1797588108000,
-      "lastSolved": 1797588108000,
+      "path": "0238-product-of-array-except-self",
+      "firstSolved": 1797754952000,
+      "lastSolved": 1797754952000,
       "langs": {
         "cpp": {
-          "hash": "d201acd4629c5a85929443c27207b50344a484f3b7537c735b3668789ddcaef3",
-          "file": "richest-customer-wealth.cpp",
+          "hash": "5e64c2c7d63c4d1d5b609c34508309e2a0ca0d6f1343ece26a937b8d29f3f0e3",
+          "file": "product-of-array-except-self.cpp",
           "label": "C++"
         }
       },
@@ -246,18 +278,19 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "11.3 MB",
-          "runtimePct": 100,
-          "memoryPct": 45.214,
-          "ts": 1797588108000,
-          "submissionId": 2219749386
+          "runtime": "2 ms",
+          "memory": "40.1 MB",
+          "runtimePct": 61.1648,
+          "memoryPct": 73.0633,
+          "ts": 1797754952000,
+          "submissionId": 2221064827
         }
       ]
     }
   },
   "activity": {
     "2026-12-17": 2,
-    "2026-12-18": 6
+    "2026-12-18": 6,
+    "2026-12-20": 1
   }
 }
