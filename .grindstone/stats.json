@@ -257,6 +257,38 @@
       ],
       "title": "Max Consecutive Ones"
     },
+    "maximum-average-subarray-i": {
+      "difficulty": "Easy",
+      "firstSolved": 1797951115000,
+      "id": "643",
+      "langs": {
+        "cpp": {
+          "file": "maximum-average-subarray-i.cpp",
+          "hash": "2cdf042578cac85ee59a66dd538a96d71d21ed5545efe5820bc5fe8bf530b20d",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797951115000,
+      "path": "0643-maximum-average-subarray-i",
+      "slug": "maximum-average-subarray-i",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "113.4 MB",
+          "memoryPct": 94.5,
+          "runtime": "1 ms",
+          "runtimePct": 75.19669999999999,
+          "submissionId": 2222670286,
+          "ts": 1797951115000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Sliding Window"
+      ],
+      "title": "Maximum Average Subarray I"
+    },
     "maximum-subarray": {
       "difficulty": "Medium",
       "firstSolved": 1797759119000,
@@ -645,22 +677,24 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "maximum-average-subarray-i": {
-      "id": "643",
-      "title": "Maximum Average Subarray I",
-      "slug": "maximum-average-subarray-i",
-      "difficulty": "Easy",
+    "minimum-size-subarray-sum": {
+      "id": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Sliding Window"
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
       ],
-      "path": "0643-maximum-average-subarray-i",
-      "firstSolved": 1797951115000,
-      "lastSolved": 1797951115000,
+      "path": "0209-minimum-size-subarray-sum",
+      "firstSolved": 1797951904000,
+      "lastSolved": 1797951904000,
       "langs": {
         "cpp": {
-          "hash": "2cdf042578cac85ee59a66dd538a96d71d21ed5545efe5820bc5fe8bf530b20d",
-          "file": "maximum-average-subarray-i.cpp",
+          "hash": "c5d77e8a258721ba5b80bb5327866347db40481290afb768840680edae784a3d",
+          "file": "minimum-size-subarray-sum.cpp",
           "label": "C++"
         }
       },
@@ -669,11 +703,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "1 ms",
-          "memory": "113.4 MB",
-          "runtimePct": 75.19669999999999,
-          "memoryPct": 94.5,
-          "ts": 1797951115000,
-          "submissionId": 2222670286
+          "memory": "42 MB",
+          "runtimePct": 31.7179,
+          "memoryPct": 6.608999999999991,
+          "ts": 1797951904000,
+          "submissionId": 2222679320
         }
       ]
     }
@@ -683,6 +717,6 @@
     "2026-12-18": 6,
     "2026-12-20": 6,
     "2026-12-21": 6,
-    "2026-12-22": 1
+    "2026-12-22": 2
   }
 }
