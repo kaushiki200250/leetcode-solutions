@@ -161,6 +161,39 @@
       ],
       "title": "Consecutive Characters"
     },
+    "container-with-most-water": {
+      "difficulty": "Medium",
+      "firstSolved": 1797867073000,
+      "id": "11",
+      "langs": {
+        "cpp": {
+          "file": "container-with-most-water.cpp",
+          "hash": "85aef45ea6723f4ac47aa1d191b5276ab0cca21b3fb1225bf6d3bab726fb4025",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797867073000,
+      "path": "0011-container-with-most-water",
+      "slug": "container-with-most-water",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "62.9 MB",
+          "memoryPct": 11.896000000000008,
+          "runtime": "1 ms",
+          "runtimePct": 72.5535,
+          "submissionId": 2221957395,
+          "ts": 1797867073000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ],
+      "title": "Container With Most Water"
+    },
     "find-pivot-index": {
       "difficulty": "Easy",
       "firstSolved": 1797780102000,
@@ -612,23 +645,22 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "container-with-most-water": {
-      "id": "11",
-      "title": "Container With Most Water",
-      "slug": "container-with-most-water",
-      "difficulty": "Medium",
+    "maximum-average-subarray-i": {
+      "id": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "difficulty": "Easy",
       "tags": [
         "Array",
-        "Two Pointers",
-        "Greedy"
+        "Sliding Window"
       ],
-      "path": "0011-container-with-most-water",
-      "firstSolved": 1797867073000,
-      "lastSolved": 1797867073000,
+      "path": "0643-maximum-average-subarray-i",
+      "firstSolved": 1797951115000,
+      "lastSolved": 1797951115000,
       "langs": {
         "cpp": {
-          "hash": "85aef45ea6723f4ac47aa1d191b5276ab0cca21b3fb1225bf6d3bab726fb4025",
-          "file": "container-with-most-water.cpp",
+          "hash": "2cdf042578cac85ee59a66dd538a96d71d21ed5545efe5820bc5fe8bf530b20d",
+          "file": "maximum-average-subarray-i.cpp",
           "label": "C++"
         }
       },
@@ -637,11 +669,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "1 ms",
-          "memory": "62.9 MB",
-          "runtimePct": 72.5535,
-          "memoryPct": 11.896000000000008,
-          "ts": 1797867073000,
-          "submissionId": 2221957395
+          "memory": "113.4 MB",
+          "runtimePct": 75.19669999999999,
+          "memoryPct": 94.5,
+          "ts": 1797951115000,
+          "submissionId": 2222670286
         }
       ]
     }
@@ -650,6 +682,7 @@
     "2026-12-17": 2,
     "2026-12-18": 6,
     "2026-12-20": 6,
-    "2026-12-21": 6
+    "2026-12-21": 6,
+    "2026-12-22": 1
   }
 }
