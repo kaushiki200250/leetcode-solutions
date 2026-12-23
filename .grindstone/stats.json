@@ -646,6 +646,41 @@
       ],
       "title": "Search in Rotated Sorted Array"
     },
+    "sort-colors": {
+      "difficulty": "Medium",
+      "firstSolved": 1797955002000,
+      "id": "75",
+      "langs": {
+        "cpp": {
+          "file": "sort-colors.cpp",
+          "hash": "ef28833c4f18654e5ab81189335ed5e02e4535eefbd5680a2d597fd803d1d532",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1797955002000,
+      "path": "0075-sort-colors",
+      "slug": "sort-colors",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.6 MB",
+          "memoryPct": 72.79800000000003,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2222716148,
+          "ts": 1797955002000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "title": "Sort Colors"
+    },
     "two-sum": {
       "difficulty": "Easy",
       "firstSolved": 1797519132000,
@@ -711,25 +746,26 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "sort-colors": {
-      "id": "75",
-      "title": "Sort Colors",
-      "slug": "sort-colors",
-      "difficulty": "Medium",
+    "majority-element": {
+      "id": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "difficulty": "Easy",
       "tags": [
         "Array",
-        "Two Pointers",
+        "Hash Table",
+        "Divide and Conquer",
         "Sorting",
-        "Quicksort",
-        "Bubble Sort"
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
       ],
-      "path": "0075-sort-colors",
-      "firstSolved": 1797955002000,
-      "lastSolved": 1797955002000,
+      "path": "0169-majority-element",
+      "firstSolved": 1798017238000,
+      "lastSolved": 1798017238000,
       "langs": {
         "cpp": {
-          "hash": "ef28833c4f18654e5ab81189335ed5e02e4535eefbd5680a2d597fd803d1d532",
-          "file": "sort-colors.cpp",
+          "hash": "c41dd87ce67f4782509e872f523761f051b350ecdcac0c8da75966764ef9ee77",
+          "file": "majority-element.cpp",
           "label": "C++"
         }
       },
@@ -738,11 +774,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "11.6 MB",
+          "memory": "42.1 MB",
           "runtimePct": 100,
-          "memoryPct": 72.79800000000003,
-          "ts": 1797955002000,
-          "submissionId": 2222716148
+          "memoryPct": 69.30540000000002,
+          "ts": 1798017238000,
+          "submissionId": 2223185008
         }
       ]
     }
@@ -752,6 +788,7 @@
     "2026-12-18": 6,
     "2026-12-20": 6,
     "2026-12-21": 6,
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 1
   }
 }
