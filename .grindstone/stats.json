@@ -259,6 +259,42 @@
       ],
       "title": "Find Pivot Index"
     },
+    "find-the-duplicate-number": {
+      "difficulty": "Medium",
+      "firstSolved": 1798033542000,
+      "id": "287",
+      "langs": {
+        "cpp": {
+          "file": "find-the-duplicate-number.cpp",
+          "hash": "037874194dfbb1e2a9a9c5ef824b8aa29409764692a357a0c8e3b056e06c196f",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798033542000,
+      "path": "0287-find-the-duplicate-number",
+      "slug": "find-the-duplicate-number",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "65 MB",
+          "memoryPct": 46.73869999999998,
+          "runtime": "4 ms",
+          "runtimePct": 64.8753,
+          "submissionId": 2223332821,
+          "ts": 1798033542000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Binary Search",
+        "Bit Manipulation",
+        "Pigeonhole Principle",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "title": "Find the Duplicate Number"
+    },
     "majority-element": {
       "difficulty": "Easy",
       "firstSolved": 1798017238000,
@@ -918,26 +954,24 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "find-the-duplicate-number": {
-      "id": "287",
-      "title": "Find the Duplicate Number",
-      "slug": "find-the-duplicate-number",
+    "group-anagrams": {
+      "id": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
       "difficulty": "Medium",
       "tags": [
         "Array",
-        "Two Pointers",
-        "Binary Search",
-        "Bit Manipulation",
-        "Pigeonhole Principle",
-        "Floyd's Cycle Finding Algorithm"
+        "Hash Table",
+        "String",
+        "Sorting"
       ],
-      "path": "0287-find-the-duplicate-number",
-      "firstSolved": 1798033542000,
-      "lastSolved": 1798033542000,
+      "path": "0049-group-anagrams",
+      "firstSolved": 1798038609000,
+      "lastSolved": 1798038609000,
       "langs": {
         "cpp": {
-          "hash": "037874194dfbb1e2a9a9c5ef824b8aa29409764692a357a0c8e3b056e06c196f",
-          "file": "find-the-duplicate-number.cpp",
+          "hash": "86a5985ce7c014228f1d94e2ff5a9abffd84a97a12771e271efeb8fdae941aaa",
+          "file": "group-anagrams.cpp",
           "label": "C++"
         }
       },
@@ -945,12 +979,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "4 ms",
-          "memory": "65 MB",
-          "runtimePct": 64.8753,
-          "memoryPct": 46.73869999999998,
-          "ts": 1798033542000,
-          "submissionId": 2223332821
+          "runtime": "56 ms",
+          "memory": "28.2 MB",
+          "runtimePct": 13.945500000000004,
+          "memoryPct": 18.482800000000058,
+          "ts": 1798038609000,
+          "submissionId": 2223387609
         }
       ]
     }
@@ -961,6 +995,6 @@
     "2026-12-20": 6,
     "2026-12-21": 6,
     "2026-12-22": 3,
-    "2026-12-23": 6
+    "2026-12-23": 7
   }
 }
