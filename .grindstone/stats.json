@@ -717,6 +717,39 @@
       ],
       "title": "Sort Colors"
     },
+    "spiral-matrix": {
+      "difficulty": "Medium",
+      "firstSolved": 1798018345000,
+      "id": "54",
+      "langs": {
+        "cpp": {
+          "file": "spiral-matrix.cpp",
+          "hash": "b1a039baad8820ec7397ef0414b4d220806f20b0ce064b7bdd42184f44cd543e",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798018345000,
+      "path": "0054-spiral-matrix",
+      "slug": "spiral-matrix",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.6 MB",
+          "memoryPct": 17.459400000000002,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2223196761,
+          "ts": 1798018345000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "title": "Spiral Matrix"
+    },
     "two-sum": {
       "difficulty": "Easy",
       "firstSolved": 1797519132000,
@@ -782,23 +815,24 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "spiral-matrix": {
-      "id": "54",
-      "title": "Spiral Matrix",
-      "slug": "spiral-matrix",
+    "max-consecutive-ones-iii": {
+      "id": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
       "difficulty": "Medium",
       "tags": [
         "Array",
-        "Matrix",
-        "Simulation"
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
       ],
-      "path": "0054-spiral-matrix",
-      "firstSolved": 1798018345000,
-      "lastSolved": 1798018345000,
+      "path": "1004-max-consecutive-ones-iii",
+      "firstSolved": 1798018666000,
+      "lastSolved": 1798018666000,
       "langs": {
         "cpp": {
-          "hash": "b1a039baad8820ec7397ef0414b4d220806f20b0ce064b7bdd42184f44cd543e",
-          "file": "spiral-matrix.cpp",
+          "hash": "6c4a3a7d0f04069d60b82b560f5afa0a746133912df5ef985cebe80f4a9a41e8",
+          "file": "max-consecutive-ones-iii.cpp",
           "label": "C++"
         }
       },
@@ -806,12 +840,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "9.6 MB",
-          "runtimePct": 100,
-          "memoryPct": 17.459400000000002,
-          "ts": 1798018345000,
-          "submissionId": 2223196761
+          "runtime": "2 ms",
+          "memory": "79.5 MB",
+          "runtimePct": 44.7449,
+          "memoryPct": 25.98439999999998,
+          "ts": 1798018666000,
+          "submissionId": 2223200069
         }
       ]
     }
@@ -822,6 +856,6 @@
     "2026-12-20": 6,
     "2026-12-21": 6,
     "2026-12-22": 3,
-    "2026-12-23": 2
+    "2026-12-23": 3
   }
 }
