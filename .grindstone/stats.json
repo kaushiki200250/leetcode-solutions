@@ -293,6 +293,40 @@
       ],
       "title": "Max Consecutive Ones"
     },
+    "max-consecutive-ones-iii": {
+      "difficulty": "Medium",
+      "firstSolved": 1798018666000,
+      "id": "1004",
+      "langs": {
+        "cpp": {
+          "file": "max-consecutive-ones-iii.cpp",
+          "hash": "6c4a3a7d0f04069d60b82b560f5afa0a746133912df5ef985cebe80f4a9a41e8",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798018666000,
+      "path": "1004-max-consecutive-ones-iii",
+      "slug": "max-consecutive-ones-iii",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "79.5 MB",
+          "memoryPct": 25.98439999999998,
+          "runtime": "2 ms",
+          "runtimePct": 44.7449,
+          "submissionId": 2223200069,
+          "ts": 1798018666000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Sliding Window",
+        "Prefix Sum"
+      ],
+      "title": "Max Consecutive Ones III"
+    },
     "maximum-average-subarray-i": {
       "difficulty": "Easy",
       "firstSolved": 1797951115000,
@@ -815,24 +849,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "max-consecutive-ones-iii": {
-      "id": "1004",
-      "title": "Max Consecutive Ones III",
-      "slug": "max-consecutive-ones-iii",
-      "difficulty": "Medium",
+    "contains-duplicate": {
+      "id": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "difficulty": "Easy",
       "tags": [
         "Array",
-        "Binary Search",
-        "Sliding Window",
-        "Prefix Sum"
+        "Hash Table",
+        "Sorting"
       ],
-      "path": "1004-max-consecutive-ones-iii",
-      "firstSolved": 1798018666000,
-      "lastSolved": 1798018666000,
+      "path": "0217-contains-duplicate",
+      "firstSolved": 1798032981000,
+      "lastSolved": 1798032981000,
       "langs": {
         "cpp": {
-          "hash": "6c4a3a7d0f04069d60b82b560f5afa0a746133912df5ef985cebe80f4a9a41e8",
-          "file": "max-consecutive-ones-iii.cpp",
+          "hash": "314ef481afbc4cd2a310c025d0de605ab2ed4216d3ba4e936703bba6db22c1bb",
+          "file": "contains-duplicate.cpp",
           "label": "C++"
         }
       },
@@ -840,12 +873,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "79.5 MB",
-          "runtimePct": 44.7449,
-          "memoryPct": 25.98439999999998,
-          "ts": 1798018666000,
-          "submissionId": 2223200069
+          "runtime": "26 ms",
+          "memory": "83.6 MB",
+          "runtimePct": 91.80859999999997,
+          "memoryPct": 89.3297,
+          "ts": 1798032981000,
+          "submissionId": 2223326896
         }
       ]
     }
@@ -856,6 +889,6 @@
     "2026-12-20": 6,
     "2026-12-21": 6,
     "2026-12-22": 3,
-    "2026-12-23": 3
+    "2026-12-23": 4
   }
 }
