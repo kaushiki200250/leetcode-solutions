@@ -226,6 +226,42 @@
       ],
       "title": "Find Pivot Index"
     },
+    "majority-element": {
+      "difficulty": "Easy",
+      "firstSolved": 1798017238000,
+      "id": "169",
+      "langs": {
+        "cpp": {
+          "file": "majority-element.cpp",
+          "hash": "c41dd87ce67f4782509e872f523761f051b350ecdcac0c8da75966764ef9ee77",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798017238000,
+      "path": "0169-majority-element",
+      "slug": "majority-element",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "42.1 MB",
+          "memoryPct": 69.30540000000002,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2223185008,
+          "ts": 1798017238000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "title": "Majority Element"
+    },
     "max-consecutive-ones": {
       "difficulty": "Easy",
       "firstSolved": 1797583903000,
@@ -746,26 +782,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "majority-element": {
-      "id": "169",
-      "title": "Majority Element",
-      "slug": "majority-element",
-      "difficulty": "Easy",
+    "spiral-matrix": {
+      "id": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Hash Table",
-        "Divide and Conquer",
-        "Sorting",
-        "Counting",
-        "Boyer–Moore Majority Vote Algorithm"
+        "Matrix",
+        "Simulation"
       ],
-      "path": "0169-majority-element",
-      "firstSolved": 1798017238000,
-      "lastSolved": 1798017238000,
+      "path": "0054-spiral-matrix",
+      "firstSolved": 1798018345000,
+      "lastSolved": 1798018345000,
       "langs": {
         "cpp": {
-          "hash": "c41dd87ce67f4782509e872f523761f051b350ecdcac0c8da75966764ef9ee77",
-          "file": "majority-element.cpp",
+          "hash": "b1a039baad8820ec7397ef0414b4d220806f20b0ce064b7bdd42184f44cd543e",
+          "file": "spiral-matrix.cpp",
           "label": "C++"
         }
       },
@@ -774,11 +807,11 @@
           "lang": "cpp",
           "label": "C++",
           "runtime": "0 ms",
-          "memory": "42.1 MB",
+          "memory": "9.6 MB",
           "runtimePct": 100,
-          "memoryPct": 69.30540000000002,
-          "ts": 1798017238000,
-          "submissionId": 2223185008
+          "memoryPct": 17.459400000000002,
+          "ts": 1798018345000,
+          "submissionId": 2223196761
         }
       ]
     }
@@ -789,6 +822,6 @@
     "2026-12-20": 6,
     "2026-12-21": 6,
     "2026-12-22": 3,
-    "2026-12-23": 1
+    "2026-12-23": 2
   }
 }
