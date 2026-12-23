@@ -492,6 +492,42 @@
       ],
       "title": "Minimum Size Subarray Sum"
     },
+    "missing-number": {
+      "difficulty": "Easy",
+      "firstSolved": 1798033291000,
+      "id": "268",
+      "langs": {
+        "cpp": {
+          "file": "missing-number.cpp",
+          "hash": "0c3b4b7c9566f4688a695e977f0dee92e037d0bcce35c9a327bfc7e2b90889cf",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798033291000,
+      "path": "0268-missing-number",
+      "slug": "missing-number",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "21.5 MB",
+          "memoryPct": 95.36689999999999,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2223330158,
+          "ts": 1798033291000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Math",
+        "Binary Search",
+        "Bit Manipulation",
+        "Sorting"
+      ],
+      "title": "Missing Number"
+    },
     "move-zeroes": {
       "difficulty": "Easy",
       "firstSolved": 1797842371000,
@@ -882,26 +918,26 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "missing-number": {
-      "id": "268",
-      "title": "Missing Number",
-      "slug": "missing-number",
-      "difficulty": "Easy",
+    "find-the-duplicate-number": {
+      "id": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Hash Table",
-        "Math",
+        "Two Pointers",
         "Binary Search",
         "Bit Manipulation",
-        "Sorting"
+        "Pigeonhole Principle",
+        "Floyd's Cycle Finding Algorithm"
       ],
-      "path": "0268-missing-number",
-      "firstSolved": 1798033291000,
-      "lastSolved": 1798033291000,
+      "path": "0287-find-the-duplicate-number",
+      "firstSolved": 1798033542000,
+      "lastSolved": 1798033542000,
       "langs": {
         "cpp": {
-          "hash": "0c3b4b7c9566f4688a695e977f0dee92e037d0bcce35c9a327bfc7e2b90889cf",
-          "file": "missing-number.cpp",
+          "hash": "037874194dfbb1e2a9a9c5ef824b8aa29409764692a357a0c8e3b056e06c196f",
+          "file": "find-the-duplicate-number.cpp",
           "label": "C++"
         }
       },
@@ -909,12 +945,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "21.5 MB",
-          "runtimePct": 100,
-          "memoryPct": 95.36689999999999,
-          "ts": 1798033291000,
-          "submissionId": 2223330158
+          "runtime": "4 ms",
+          "memory": "65 MB",
+          "runtimePct": 64.8753,
+          "memoryPct": 46.73869999999998,
+          "ts": 1798033542000,
+          "submissionId": 2223332821
         }
       ]
     }
@@ -925,6 +961,6 @@
     "2026-12-20": 6,
     "2026-12-21": 6,
     "2026-12-22": 3,
-    "2026-12-23": 5
+    "2026-12-23": 6
   }
 }
