@@ -923,6 +923,44 @@
       ],
       "title": "Spiral Matrix"
     },
+    "top-k-frequent-elements": {
+      "difficulty": "Medium",
+      "firstSolved": 1798096270000,
+      "id": "347",
+      "langs": {
+        "cpp": {
+          "file": "top-k-frequent-elements.cpp",
+          "hash": "db7c677b1168ec41f2268aeb84e36e8ab353dd69c0b8ee3fd43091cc337d184c",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798096270000,
+      "path": "0347-top-k-frequent-elements",
+      "slug": "top-k-frequent-elements",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "18.9 MB",
+          "memoryPct": 28.2046,
+          "runtime": "3 ms",
+          "runtimePct": 52.48320000000001,
+          "submissionId": 2223803793,
+          "ts": 1798096270000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Divide and Conquer",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting",
+        "Quickselect"
+      ],
+      "title": "Top K Frequent Elements"
+    },
     "two-sum": {
       "difficulty": "Easy",
       "firstSolved": 1797519132000,
@@ -988,28 +1026,23 @@
       ],
       "title": "Two Sum II - Input Array Is Sorted"
     },
-    "top-k-frequent-elements": {
-      "id": "347",
-      "title": "Top K Frequent Elements",
-      "slug": "top-k-frequent-elements",
-      "difficulty": "Medium",
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
       "tags": [
-        "Array",
         "Hash Table",
-        "Divide and Conquer",
-        "Sorting",
-        "Heap (Priority Queue)",
-        "Bucket Sort",
-        "Counting",
-        "Quickselect"
+        "String",
+        "Sorting"
       ],
-      "path": "0347-top-k-frequent-elements",
-      "firstSolved": 1798096270000,
-      "lastSolved": 1798096270000,
+      "path": "0242-valid-anagram",
+      "firstSolved": 1798096819000,
+      "lastSolved": 1798096819000,
       "langs": {
         "cpp": {
-          "hash": "db7c677b1168ec41f2268aeb84e36e8ab353dd69c0b8ee3fd43091cc337d184c",
-          "file": "top-k-frequent-elements.cpp",
+          "hash": "833f0de419e236b36592ea236277ca8762c9c1469554332a2b081d655cede215",
+          "file": "valid-anagram.cpp",
           "label": "C++"
         }
       },
@@ -1017,12 +1050,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "3 ms",
-          "memory": "18.9 MB",
-          "runtimePct": 52.48320000000001,
-          "memoryPct": 28.2046,
-          "ts": 1798096270000,
-          "submissionId": 2223803793
+          "runtime": "4 ms",
+          "memory": "9.6 MB",
+          "runtimePct": 32.92609999999999,
+          "memoryPct": 86.54750000000001,
+          "ts": 1798096819000,
+          "submissionId": 2223809473
         }
       ]
     }
@@ -1034,6 +1067,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 1
+    "2026-12-24": 2
   }
 }
