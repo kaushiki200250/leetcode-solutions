@@ -328,6 +328,40 @@
       ],
       "title": "Find the Duplicate Number"
     },
+    "first-unique-character-in-a-string": {
+      "difficulty": "Easy",
+      "firstSolved": 1798100388000,
+      "id": "387",
+      "langs": {
+        "cpp": {
+          "file": "first-unique-character-in-a-string.cpp",
+          "hash": "1f07cebb2f5671c06f31b4e811efff02dc1b1cfc8aad7fa0ea1eee622a3b8b72",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798100388000,
+      "path": "0387-first-unique-character-in-a-string",
+      "slug": "first-unique-character-in-a-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "14.6 MB",
+          "memoryPct": 67.55360000000002,
+          "runtime": "4 ms",
+          "runtimePct": 76.1043,
+          "submissionId": 2223842304,
+          "ts": 1798100388000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Queue",
+        "Counting"
+      ],
+      "title": "First Unique Character in a String"
+    },
     "group-anagrams": {
       "difficulty": "Medium",
       "firstSolved": 1798038609000,
@@ -1321,24 +1355,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "first-unique-character-in-a-string": {
-      "id": "387",
-      "title": "First Unique Character in a String",
-      "slug": "first-unique-character-in-a-string",
-      "difficulty": "Easy",
+    "longest-palindromic-substring": {
+      "id": "5",
+      "title": "Longest Palindromic Substring",
+      "slug": "longest-palindromic-substring",
+      "difficulty": "Medium",
       "tags": [
-        "Hash Table",
+        "Two Pointers",
         "String",
-        "Queue",
-        "Counting"
+        "Dynamic Programming",
+        "Manacher"
       ],
-      "path": "0387-first-unique-character-in-a-string",
-      "firstSolved": 1798100388000,
-      "lastSolved": 1798100388000,
+      "path": "0005-longest-palindromic-substring",
+      "firstSolved": 1798121877000,
+      "lastSolved": 1798121877000,
       "langs": {
         "cpp": {
-          "hash": "1f07cebb2f5671c06f31b4e811efff02dc1b1cfc8aad7fa0ea1eee622a3b8b72",
-          "file": "first-unique-character-in-a-string.cpp",
+          "hash": "55e3f903ad425b5db305cde7e1dddc762b7810388e15abd6516984d768df65d3",
+          "file": "longest-palindromic-substring.cpp",
           "label": "C++"
         }
       },
@@ -1346,12 +1380,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "4 ms",
-          "memory": "14.6 MB",
-          "runtimePct": 76.1043,
-          "memoryPct": 67.55360000000002,
-          "ts": 1798100388000,
-          "submissionId": 2223842304
+          "runtime": "6 ms",
+          "memory": "9.1 MB",
+          "runtimePct": 89.33590000000001,
+          "memoryPct": 98.7336,
+          "ts": 1798121877000,
+          "submissionId": 2224032253
         }
       ]
     }
@@ -1363,6 +1397,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 11
+    "2026-12-24": 12
   }
 }
