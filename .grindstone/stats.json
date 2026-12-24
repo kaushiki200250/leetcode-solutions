@@ -362,6 +362,39 @@
       ],
       "title": "Group Anagrams"
     },
+    "longest-consecutive-sequence": {
+      "difficulty": "Medium",
+      "firstSolved": 1798097664000,
+      "id": "128",
+      "langs": {
+        "cpp": {
+          "file": "longest-consecutive-sequence.cpp",
+          "hash": "2a5774f9cae84038eb864a95eb39e2c9377c5b9278cae662b503b99a97126704",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798097664000,
+      "path": "0128-longest-consecutive-sequence",
+      "slug": "longest-consecutive-sequence",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "88.6 MB",
+          "memoryPct": 87.30709999999985,
+          "runtime": "97 ms",
+          "runtimePct": 30.0120999999999,
+          "submissionId": 2223818123,
+          "ts": 1798097664000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Union-Find"
+      ],
+      "title": "Longest Consecutive Sequence"
+    },
     "majority-element": {
       "difficulty": "Easy",
       "firstSolved": 1798017238000,
@@ -1125,23 +1158,22 @@
       ],
       "title": "Valid Anagram"
     },
-    "longest-consecutive-sequence": {
-      "id": "128",
-      "title": "Longest Consecutive Sequence",
-      "slug": "longest-consecutive-sequence",
-      "difficulty": "Medium",
+    "reverse-string": {
+      "id": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Hash Table",
-        "Union-Find"
+        "Two Pointers",
+        "String"
       ],
-      "path": "0128-longest-consecutive-sequence",
-      "firstSolved": 1798097664000,
-      "lastSolved": 1798097664000,
+      "path": "0344-reverse-string",
+      "firstSolved": 1798098920000,
+      "lastSolved": 1798098920000,
       "langs": {
         "cpp": {
-          "hash": "2a5774f9cae84038eb864a95eb39e2c9377c5b9278cae662b503b99a97126704",
-          "file": "longest-consecutive-sequence.cpp",
+          "hash": "08a387310cb82af4291096fd8dd1e9ec86ecc0de362e0738f479246f8de6b3ff",
+          "file": "reverse-string.cpp",
           "label": "C++"
         }
       },
@@ -1149,12 +1181,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "97 ms",
-          "memory": "88.6 MB",
-          "runtimePct": 30.0120999999999,
-          "memoryPct": 87.30709999999985,
-          "ts": 1798097664000,
-          "submissionId": 2223818123
+          "runtime": "0 ms",
+          "memory": "27.2 MB",
+          "runtimePct": 100,
+          "memoryPct": 49.2111,
+          "ts": 1798098920000,
+          "submissionId": 2223829471
         }
       ]
     }
@@ -1166,6 +1198,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 5
+    "2026-12-24": 6
   }
 }
