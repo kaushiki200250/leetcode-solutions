@@ -429,6 +429,40 @@
       ],
       "title": "Longest Consecutive Sequence"
     },
+    "longest-palindromic-substring": {
+      "difficulty": "Medium",
+      "firstSolved": 1798121877000,
+      "id": "5",
+      "langs": {
+        "cpp": {
+          "file": "longest-palindromic-substring.cpp",
+          "hash": "55e3f903ad425b5db305cde7e1dddc762b7810388e15abd6516984d768df65d3",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798121877000,
+      "path": "0005-longest-palindromic-substring",
+      "slug": "longest-palindromic-substring",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.1 MB",
+          "memoryPct": 98.7336,
+          "runtime": "6 ms",
+          "runtimePct": 89.33590000000001,
+          "submissionId": 2224032253,
+          "ts": 1798121877000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming",
+        "Manacher"
+      ],
+      "title": "Longest Palindromic Substring"
+    },
     "longest-repeating-character-replacement": {
       "difficulty": "Medium",
       "firstSolved": 1798100188000,
@@ -1355,24 +1389,22 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-palindromic-substring": {
-      "id": "5",
-      "title": "Longest Palindromic Substring",
-      "slug": "longest-palindromic-substring",
+    "removing-minimum-and-maximum-from-array": {
+      "id": "2091",
+      "title": "Removing Minimum and Maximum From Array",
+      "slug": "removing-minimum-and-maximum-from-array",
       "difficulty": "Medium",
       "tags": [
-        "Two Pointers",
-        "String",
-        "Dynamic Programming",
-        "Manacher"
+        "Array",
+        "Greedy"
       ],
-      "path": "0005-longest-palindromic-substring",
-      "firstSolved": 1798121877000,
-      "lastSolved": 1798121877000,
+      "path": "2091-removing-minimum-and-maximum-from-array",
+      "firstSolved": 1798122713000,
+      "lastSolved": 1798122713000,
       "langs": {
         "cpp": {
-          "hash": "55e3f903ad425b5db305cde7e1dddc762b7810388e15abd6516984d768df65d3",
-          "file": "longest-palindromic-substring.cpp",
+          "hash": "5f0cd95203fb44efe02382924e07f9e25f877c33e4c4d74d2c5c7c8384300b6d",
+          "file": "removing-minimum-and-maximum-from-array.cpp",
           "label": "C++"
         }
       },
@@ -1380,12 +1412,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "6 ms",
-          "memory": "9.1 MB",
-          "runtimePct": 89.33590000000001,
-          "memoryPct": 98.7336,
-          "ts": 1798121877000,
-          "submissionId": 2224032253
+          "runtime": "1 ms",
+          "memory": "91.9 MB",
+          "runtimePct": 79.779,
+          "memoryPct": 87.6243,
+          "ts": 1798122713000,
+          "submissionId": 2224040537
         }
       ]
     }
@@ -1397,6 +1429,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 12
+    "2026-12-24": 13
   }
 }
