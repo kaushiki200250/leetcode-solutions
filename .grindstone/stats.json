@@ -395,6 +395,39 @@
       ],
       "title": "Longest Consecutive Sequence"
     },
+    "longest-repeating-character-replacement": {
+      "difficulty": "Medium",
+      "firstSolved": 1798100188000,
+      "id": "424",
+      "langs": {
+        "cpp": {
+          "file": "longest-repeating-character-replacement.cpp",
+          "hash": "3cd208179a0e82ded923dfc4ac1811fb74dc096e500f282fc91e47cb03900496",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798100188000,
+      "path": "0424-longest-repeating-character-replacement",
+      "slug": "longest-repeating-character-replacement",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "10.9 MB",
+          "memoryPct": 44.12940000000002,
+          "runtime": "2 ms",
+          "runtimePct": 78.3809,
+          "submissionId": 2223840507,
+          "ts": 1798100188000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Longest Repeating Character Replacement"
+    },
     "longest-substring-without-repeating-characters": {
       "difficulty": "Medium",
       "firstSolved": 1798100024000,
@@ -1288,23 +1321,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-repeating-character-replacement": {
-      "id": "424",
-      "title": "Longest Repeating Character Replacement",
-      "slug": "longest-repeating-character-replacement",
-      "difficulty": "Medium",
+    "first-unique-character-in-a-string": {
+      "id": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
       "tags": [
         "Hash Table",
         "String",
-        "Sliding Window"
+        "Queue",
+        "Counting"
       ],
-      "path": "0424-longest-repeating-character-replacement",
-      "firstSolved": 1798100188000,
-      "lastSolved": 1798100188000,
+      "path": "0387-first-unique-character-in-a-string",
+      "firstSolved": 1798100388000,
+      "lastSolved": 1798100388000,
       "langs": {
         "cpp": {
-          "hash": "3cd208179a0e82ded923dfc4ac1811fb74dc096e500f282fc91e47cb03900496",
-          "file": "longest-repeating-character-replacement.cpp",
+          "hash": "1f07cebb2f5671c06f31b4e811efff02dc1b1cfc8aad7fa0ea1eee622a3b8b72",
+          "file": "first-unique-character-in-a-string.cpp",
           "label": "C++"
         }
       },
@@ -1312,12 +1346,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "10.9 MB",
-          "runtimePct": 78.3809,
-          "memoryPct": 44.12940000000002,
-          "ts": 1798100188000,
-          "submissionId": 2223840507
+          "runtime": "4 ms",
+          "memory": "14.6 MB",
+          "runtimePct": 76.1043,
+          "memoryPct": 67.55360000000002,
+          "ts": 1798100388000,
+          "submissionId": 2223842304
         }
       ]
     }
@@ -1329,6 +1363,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 10
+    "2026-12-24": 11
   }
 }
