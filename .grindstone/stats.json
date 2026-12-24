@@ -227,6 +227,39 @@
       ],
       "title": "Contains Duplicate"
     },
+    "contiguous-array": {
+      "difficulty": "Medium",
+      "firstSolved": 1798097520000,
+      "id": "525",
+      "langs": {
+        "cpp": {
+          "file": "contiguous-array.cpp",
+          "hash": "d1d44c334c2dfdade8a6f210fd1968e128c64e6cd516cc76f4ff6488b62edc86",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798097520000,
+      "path": "0525-contiguous-array",
+      "slug": "contiguous-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "88.1 MB",
+          "memoryPct": 85.36290000000004,
+          "runtime": "25 ms",
+          "runtimePct": 67.64130000000002,
+          "submissionId": 2223816763,
+          "ts": 1798097520000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "title": "Contiguous Array"
+    },
     "find-pivot-index": {
       "difficulty": "Easy",
       "firstSolved": 1797780102000,
@@ -1092,23 +1125,23 @@
       ],
       "title": "Valid Anagram"
     },
-    "contiguous-array": {
-      "id": "525",
-      "title": "Contiguous Array",
-      "slug": "contiguous-array",
+    "longest-consecutive-sequence": {
+      "id": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Hash Table",
-        "Prefix Sum"
+        "Union-Find"
       ],
-      "path": "0525-contiguous-array",
-      "firstSolved": 1798097520000,
-      "lastSolved": 1798097520000,
+      "path": "0128-longest-consecutive-sequence",
+      "firstSolved": 1798097664000,
+      "lastSolved": 1798097664000,
       "langs": {
         "cpp": {
-          "hash": "d1d44c334c2dfdade8a6f210fd1968e128c64e6cd516cc76f4ff6488b62edc86",
-          "file": "contiguous-array.cpp",
+          "hash": "2a5774f9cae84038eb864a95eb39e2c9377c5b9278cae662b503b99a97126704",
+          "file": "longest-consecutive-sequence.cpp",
           "label": "C++"
         }
       },
@@ -1116,12 +1149,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "25 ms",
-          "memory": "88.1 MB",
-          "runtimePct": 67.64130000000002,
-          "memoryPct": 85.36290000000004,
-          "ts": 1798097520000,
-          "submissionId": 2223816763
+          "runtime": "97 ms",
+          "memory": "88.6 MB",
+          "runtimePct": 30.0120999999999,
+          "memoryPct": 87.30709999999985,
+          "ts": 1798097664000,
+          "submissionId": 2223818123
         }
       ]
     }
@@ -1133,6 +1166,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 4
+    "2026-12-24": 5
   }
 }
