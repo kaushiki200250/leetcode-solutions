@@ -1054,6 +1054,39 @@
       ],
       "title": "Subarray Sum Equals K"
     },
+    "subarray-sums-divisible-by-k": {
+      "difficulty": "Medium",
+      "firstSolved": 1798099713000,
+      "id": "974",
+      "langs": {
+        "cpp": {
+          "file": "subarray-sums-divisible-by-k.cpp",
+          "hash": "dcca666036376422e0690abd2e144f3933986af5aa6928389c82170780b53f3e",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798099713000,
+      "path": "0974-subarray-sums-divisible-by-k",
+      "slug": "subarray-sums-divisible-by-k",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "35.7 MB",
+          "memoryPct": 18.343899999999977,
+          "runtime": "10 ms",
+          "runtimePct": 79.3168,
+          "submissionId": 2223836390,
+          "ts": 1798099713000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "title": "Subarray Sums Divisible by K"
+    },
     "top-k-frequent-elements": {
       "difficulty": "Medium",
       "firstSolved": 1798096270000,
@@ -1222,23 +1255,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "subarray-sums-divisible-by-k": {
-      "id": "974",
-      "title": "Subarray Sums Divisible by K",
-      "slug": "subarray-sums-divisible-by-k",
+    "longest-substring-without-repeating-characters": {
+      "id": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
       "difficulty": "Medium",
       "tags": [
-        "Array",
         "Hash Table",
-        "Prefix Sum"
+        "String",
+        "Sliding Window"
       ],
-      "path": "0974-subarray-sums-divisible-by-k",
-      "firstSolved": 1798099713000,
-      "lastSolved": 1798099713000,
+      "path": "0003-longest-substring-without-repeating-characters",
+      "firstSolved": 1798100024000,
+      "lastSolved": 1798100024000,
       "langs": {
         "cpp": {
-          "hash": "dcca666036376422e0690abd2e144f3933986af5aa6928389c82170780b53f3e",
-          "file": "subarray-sums-divisible-by-k.cpp",
+          "hash": "b032d9ba90afbaa145b92a7a24478da3e69bbda654289f6d9ccd2a665e2386b1",
+          "file": "longest-substring-without-repeating-characters.cpp",
           "label": "C++"
         }
       },
@@ -1246,12 +1279,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "10 ms",
-          "memory": "35.7 MB",
-          "runtimePct": 79.3168,
-          "memoryPct": 18.343899999999977,
-          "ts": 1798099713000,
-          "submissionId": 2223836390
+          "runtime": "328 ms",
+          "memory": "81.3 MB",
+          "runtimePct": 27.884199999999968,
+          "memoryPct": 15.309899999999791,
+          "ts": 1798100024000,
+          "submissionId": 2223839150
         }
       ]
     }
@@ -1263,6 +1296,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 8
+    "2026-12-24": 9
   }
 }
