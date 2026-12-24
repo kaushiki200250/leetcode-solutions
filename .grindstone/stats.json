@@ -260,6 +260,40 @@
       ],
       "title": "Contiguous Array"
     },
+    "determine-if-two-strings-are-close": {
+      "difficulty": "Medium",
+      "firstSolved": 1798122834000,
+      "id": "1657",
+      "langs": {
+        "cpp": {
+          "file": "determine-if-two-strings-are-close.cpp",
+          "hash": "852eaf6855c31eb62cf71a7213f9c15413e246eb48b12551b724d76cec73b5bc",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798122834000,
+      "path": "1657-determine-if-two-strings-are-close",
+      "slug": "determine-if-two-strings-are-close",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "23.3 MB",
+          "memoryPct": 87.83130000000001,
+          "runtime": "6 ms",
+          "runtimePct": 95.24030000000002,
+          "submissionId": 2224041677,
+          "ts": 1798122834000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting",
+        "Counting"
+      ],
+      "title": "Determine if Two Strings Are Close"
+    },
     "find-pivot-index": {
       "difficulty": "Easy",
       "firstSolved": 1797780102000,
@@ -1421,24 +1455,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "determine-if-two-strings-are-close": {
-      "id": "1657",
-      "title": "Determine if Two Strings Are Close",
-      "slug": "determine-if-two-strings-are-close",
-      "difficulty": "Medium",
+    "longest-common-prefix": {
+      "id": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
       "tags": [
-        "Hash Table",
+        "Array",
         "String",
-        "Sorting",
-        "Counting"
+        "Trie"
       ],
-      "path": "1657-determine-if-two-strings-are-close",
-      "firstSolved": 1798122834000,
-      "lastSolved": 1798122834000,
+      "path": "0014-longest-common-prefix",
+      "firstSolved": 1798124968000,
+      "lastSolved": 1798124968000,
       "langs": {
         "cpp": {
-          "hash": "852eaf6855c31eb62cf71a7213f9c15413e246eb48b12551b724d76cec73b5bc",
-          "file": "determine-if-two-strings-are-close.cpp",
+          "hash": "f4b449b9c6d817803cd7698cb5010af61fbafb9bd7a0a78e718bfbc9480c8caa",
+          "file": "longest-common-prefix.cpp",
           "label": "C++"
         }
       },
@@ -1446,12 +1479,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "6 ms",
-          "memory": "23.3 MB",
-          "runtimePct": 95.24030000000002,
-          "memoryPct": 87.83130000000001,
-          "ts": 1798122834000,
-          "submissionId": 2224041677
+          "runtime": "0 ms",
+          "memory": "11.7 MB",
+          "runtimePct": 100,
+          "memoryPct": 65.63329999999999,
+          "ts": 1798124968000,
+          "submissionId": 2224061858
         }
       ]
     }
@@ -1463,6 +1496,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 14
+    "2026-12-24": 15
   }
 }
