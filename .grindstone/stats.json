@@ -926,6 +926,38 @@
       ],
       "title": "Remove Element"
     },
+    "removing-minimum-and-maximum-from-array": {
+      "difficulty": "Medium",
+      "firstSolved": 1798122713000,
+      "id": "2091",
+      "langs": {
+        "cpp": {
+          "file": "removing-minimum-and-maximum-from-array.cpp",
+          "hash": "5f0cd95203fb44efe02382924e07f9e25f877c33e4c4d74d2c5c7c8384300b6d",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798122713000,
+      "path": "2091-removing-minimum-and-maximum-from-array",
+      "slug": "removing-minimum-and-maximum-from-array",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "91.9 MB",
+          "memoryPct": 87.6243,
+          "runtime": "1 ms",
+          "runtimePct": 79.779,
+          "submissionId": 2224040537,
+          "ts": 1798122713000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Greedy"
+      ],
+      "title": "Removing Minimum and Maximum From Array"
+    },
     "reverse-string": {
       "difficulty": "Easy",
       "firstSolved": 1798098920000,
@@ -1389,22 +1421,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "removing-minimum-and-maximum-from-array": {
-      "id": "2091",
-      "title": "Removing Minimum and Maximum From Array",
-      "slug": "removing-minimum-and-maximum-from-array",
+    "determine-if-two-strings-are-close": {
+      "id": "1657",
+      "title": "Determine if Two Strings Are Close",
+      "slug": "determine-if-two-strings-are-close",
       "difficulty": "Medium",
       "tags": [
-        "Array",
-        "Greedy"
+        "Hash Table",
+        "String",
+        "Sorting",
+        "Counting"
       ],
-      "path": "2091-removing-minimum-and-maximum-from-array",
-      "firstSolved": 1798122713000,
-      "lastSolved": 1798122713000,
+      "path": "1657-determine-if-two-strings-are-close",
+      "firstSolved": 1798122834000,
+      "lastSolved": 1798122834000,
       "langs": {
         "cpp": {
-          "hash": "5f0cd95203fb44efe02382924e07f9e25f877c33e4c4d74d2c5c7c8384300b6d",
-          "file": "removing-minimum-and-maximum-from-array.cpp",
+          "hash": "852eaf6855c31eb62cf71a7213f9c15413e246eb48b12551b724d76cec73b5bc",
+          "file": "determine-if-two-strings-are-close.cpp",
           "label": "C++"
         }
       },
@@ -1412,12 +1446,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1 ms",
-          "memory": "91.9 MB",
-          "runtimePct": 79.779,
-          "memoryPct": 87.6243,
-          "ts": 1798122713000,
-          "submissionId": 2224040537
+          "runtime": "6 ms",
+          "memory": "23.3 MB",
+          "runtimePct": 95.24030000000002,
+          "memoryPct": 87.83130000000001,
+          "ts": 1798122834000,
+          "submissionId": 2224041677
         }
       ]
     }
@@ -1429,6 +1463,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 13
+    "2026-12-24": 14
   }
 }
