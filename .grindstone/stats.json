@@ -1191,21 +1191,54 @@
       "title": "Valid Anagram"
     },
     "valid-palindrome": {
-      "id": "125",
-      "title": "Valid Palindrome",
-      "slug": "valid-palindrome",
       "difficulty": "Easy",
+      "firstSolved": 1798099392000,
+      "id": "125",
+      "langs": {
+        "cpp": {
+          "file": "valid-palindrome.cpp",
+          "hash": "811048c36c43641a5fe0947f1efd352938b77fa78a709f181e00f958b958da45",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798099392000,
+      "path": "0125-valid-palindrome",
+      "slug": "valid-palindrome",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.9 MB",
+          "memoryPct": 52.139600000000016,
+          "runtime": "2 ms",
+          "runtimePct": 44.26199999999999,
+          "submissionId": 2223833603,
+          "ts": 1798099392000
+        }
+      ],
       "tags": [
         "Two Pointers",
         "String"
       ],
-      "path": "0125-valid-palindrome",
-      "firstSolved": 1798099392000,
-      "lastSolved": 1798099392000,
+      "title": "Valid Palindrome"
+    },
+    "subarray-sums-divisible-by-k": {
+      "id": "974",
+      "title": "Subarray Sums Divisible by K",
+      "slug": "subarray-sums-divisible-by-k",
+      "difficulty": "Medium",
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "path": "0974-subarray-sums-divisible-by-k",
+      "firstSolved": 1798099713000,
+      "lastSolved": 1798099713000,
       "langs": {
         "cpp": {
-          "hash": "811048c36c43641a5fe0947f1efd352938b77fa78a709f181e00f958b958da45",
-          "file": "valid-palindrome.cpp",
+          "hash": "dcca666036376422e0690abd2e144f3933986af5aa6928389c82170780b53f3e",
+          "file": "subarray-sums-divisible-by-k.cpp",
           "label": "C++"
         }
       },
@@ -1213,12 +1246,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "9.9 MB",
-          "runtimePct": 44.26199999999999,
-          "memoryPct": 52.139600000000016,
-          "ts": 1798099392000,
-          "submissionId": 2223833603
+          "runtime": "10 ms",
+          "memory": "35.7 MB",
+          "runtimePct": 79.3168,
+          "memoryPct": 18.343899999999977,
+          "ts": 1798099713000,
+          "submissionId": 2223836390
         }
       ]
     }
@@ -1230,6 +1263,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 7
+    "2026-12-24": 8
   }
 }
