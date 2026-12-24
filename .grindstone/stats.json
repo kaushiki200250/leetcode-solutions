@@ -923,6 +923,39 @@
       ],
       "title": "Spiral Matrix"
     },
+    "subarray-sum-equals-k": {
+      "difficulty": "Medium",
+      "firstSolved": 1798097340000,
+      "id": "560",
+      "langs": {
+        "cpp": {
+          "file": "subarray-sum-equals-k.cpp",
+          "hash": "71cf8f1230e97ec81390fe1e54e20c519aa8911767d1c0df0abf844a9ecf3049",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798097340000,
+      "path": "0560-subarray-sum-equals-k",
+      "slug": "subarray-sum-equals-k",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "45.2 MB",
+          "memoryPct": 79.30690000000007,
+          "runtime": "41 ms",
+          "runtimePct": 80.18920000000006,
+          "submissionId": 2223814862,
+          "ts": 1798097340000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Prefix Sum"
+      ],
+      "title": "Subarray Sum Equals K"
+    },
     "top-k-frequent-elements": {
       "difficulty": "Medium",
       "firstSolved": 1798096270000,
@@ -1059,23 +1092,23 @@
       ],
       "title": "Valid Anagram"
     },
-    "subarray-sum-equals-k": {
-      "id": "560",
-      "title": "Subarray Sum Equals K",
-      "slug": "subarray-sum-equals-k",
+    "contiguous-array": {
+      "id": "525",
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
       "difficulty": "Medium",
       "tags": [
         "Array",
         "Hash Table",
         "Prefix Sum"
       ],
-      "path": "0560-subarray-sum-equals-k",
-      "firstSolved": 1798097340000,
-      "lastSolved": 1798097340000,
+      "path": "0525-contiguous-array",
+      "firstSolved": 1798097520000,
+      "lastSolved": 1798097520000,
       "langs": {
         "cpp": {
-          "hash": "71cf8f1230e97ec81390fe1e54e20c519aa8911767d1c0df0abf844a9ecf3049",
-          "file": "subarray-sum-equals-k.cpp",
+          "hash": "d1d44c334c2dfdade8a6f210fd1968e128c64e6cd516cc76f4ff6488b62edc86",
+          "file": "contiguous-array.cpp",
           "label": "C++"
         }
       },
@@ -1083,12 +1116,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "41 ms",
-          "memory": "45.2 MB",
-          "runtimePct": 80.18920000000006,
-          "memoryPct": 79.30690000000007,
-          "ts": 1798097340000,
-          "submissionId": 2223814862
+          "runtime": "25 ms",
+          "memory": "88.1 MB",
+          "runtimePct": 67.64130000000002,
+          "memoryPct": 85.36290000000004,
+          "ts": 1798097520000,
+          "submissionId": 2223816763
         }
       ]
     }
@@ -1100,6 +1133,6 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 3
+    "2026-12-24": 4
   }
 }
