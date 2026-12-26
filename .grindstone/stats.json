@@ -430,6 +430,39 @@
       ],
       "title": "Group Anagrams"
     },
+    "longest-common-prefix": {
+      "difficulty": "Easy",
+      "firstSolved": 1798124968000,
+      "id": "14",
+      "langs": {
+        "cpp": {
+          "file": "longest-common-prefix.cpp",
+          "hash": "f4b449b9c6d817803cd7698cb5010af61fbafb9bd7a0a78e718bfbc9480c8caa",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798124968000,
+      "path": "0014-longest-common-prefix",
+      "slug": "longest-common-prefix",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "11.7 MB",
+          "memoryPct": 65.63329999999999,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2224061858,
+          "ts": 1798124968000
+        }
+      ],
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "title": "Longest Common Prefix"
+    },
     "longest-consecutive-sequence": {
       "difficulty": "Medium",
       "firstSolved": 1798097664000,
@@ -1455,23 +1488,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "longest-common-prefix": {
-      "id": "14",
-      "title": "Longest Common Prefix",
-      "slug": "longest-common-prefix",
-      "difficulty": "Easy",
+    "permutation-in-string": {
+      "id": "567",
+      "title": "Permutation in String",
+      "slug": "permutation-in-string",
+      "difficulty": "Medium",
       "tags": [
-        "Array",
+        "Hash Table",
+        "Two Pointers",
         "String",
-        "Trie"
+        "Sliding Window"
       ],
-      "path": "0014-longest-common-prefix",
-      "firstSolved": 1798124968000,
-      "lastSolved": 1798124968000,
+      "path": "0567-permutation-in-string",
+      "firstSolved": 1798277719000,
+      "lastSolved": 1798277719000,
       "langs": {
         "cpp": {
-          "hash": "f4b449b9c6d817803cd7698cb5010af61fbafb9bd7a0a78e718bfbc9480c8caa",
-          "file": "longest-common-prefix.cpp",
+          "hash": "6cd6db34ec887513a8643194e3d5b5167cf4bb118c6b62e7f1eeb25398f8be82",
+          "file": "permutation-in-string.cpp",
           "label": "C++"
         }
       },
@@ -1479,12 +1513,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "11.7 MB",
-          "runtimePct": 100,
-          "memoryPct": 65.63329999999999,
-          "ts": 1798124968000,
-          "submissionId": 2224061858
+          "runtime": "211 ms",
+          "memory": "9.9 MB",
+          "runtimePct": 13.401799999999962,
+          "memoryPct": 52.548100000000005,
+          "ts": 1798277719000,
+          "submissionId": 2225079223
         }
       ]
     }
@@ -1496,6 +1530,7 @@
     "2026-12-21": 6,
     "2026-12-22": 3,
     "2026-12-23": 7,
-    "2026-12-24": 15
+    "2026-12-24": 15,
+    "2026-12-26": 1
   }
 }
