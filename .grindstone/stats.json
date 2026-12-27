@@ -362,6 +362,42 @@
       ],
       "title": "Find the Duplicate Number"
     },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "difficulty": "Easy",
+      "firstSolved": 1798380543000,
+      "id": "28",
+      "langs": {
+        "cpp": {
+          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "hash": "63bd49c962af5427c01966809a1e1e14a1d0d9f3771e5ff569366b70cfb93669",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798380543000,
+      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.2 MB",
+          "memoryPct": 17.14460000000002,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2225975820,
+          "ts": 1798380543000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ],
+      "title": "Find the Index of the First Occurrence in a String"
+    },
     "first-unique-character-in-a-string": {
       "difficulty": "Easy",
       "firstSolved": 1798100388000,
@@ -1522,26 +1558,28 @@
       ],
       "title": "Valid Palindrome"
     },
-    "find-the-index-of-the-first-occurrence-in-a-string": {
-      "id": "28",
-      "title": "Find the Index of the First Occurrence in a String",
-      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
-      "difficulty": "Easy",
+    "repeated-dna-sequences": {
+      "id": "187",
+      "title": "Repeated DNA Sequences",
+      "slug": "repeated-dna-sequences",
+      "difficulty": "Medium",
       "tags": [
-        "Two Pointers",
+        "Hash Table",
         "String",
-        "String Matching",
+        "Bit Manipulation",
+        "Sliding Window",
+        "Rolling Hash",
+        "Hash Function",
         "Z Algorithm",
-        "Knuth–Morris–Pratt Algorithm",
         "Boyer–Moore String-Search Algorithm"
       ],
-      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
-      "firstSolved": 1798380543000,
-      "lastSolved": 1798380543000,
+      "path": "0187-repeated-dna-sequences",
+      "firstSolved": 1798381201000,
+      "lastSolved": 1798381201000,
       "langs": {
         "cpp": {
-          "hash": "63bd49c962af5427c01966809a1e1e14a1d0d9f3771e5ff569366b70cfb93669",
-          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
+          "hash": "7239950b1f9a031b1e5d8c4242d4ea11cbed4adcb7088cc6563ebe0f1916055a",
+          "file": "repeated-dna-sequences.cpp",
           "label": "C++"
         }
       },
@@ -1549,12 +1587,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "9.2 MB",
-          "runtimePct": 100,
-          "memoryPct": 17.14460000000002,
-          "ts": 1798380543000,
-          "submissionId": 2225975820
+          "runtime": "1477 ms",
+          "memory": "375.3 MB",
+          "runtimePct": 44.63159999999933,
+          "memoryPct": 78.13799999999966,
+          "ts": 1798381201000,
+          "submissionId": 2225982957
         }
       ]
     }
@@ -1568,6 +1606,6 @@
     "2026-12-23": 7,
     "2026-12-24": 15,
     "2026-12-26": 1,
-    "2026-12-27": 1
+    "2026-12-27": 2
   }
 }
