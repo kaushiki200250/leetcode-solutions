@@ -933,6 +933,39 @@
       ],
       "title": "Move Zeroes"
     },
+    "palindromic-substrings": {
+      "difficulty": "Medium",
+      "firstSolved": 1798381590000,
+      "id": "647",
+      "langs": {
+        "cpp": {
+          "file": "palindromic-substrings.cpp",
+          "hash": "22b9aa14a78092d4edc6880e1f9d6fa9b5949e647df1d7026b82a89b2d062230",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798381590000,
+      "path": "0647-palindromic-substrings",
+      "slug": "palindromic-substrings",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "8.5 MB",
+          "memoryPct": 84.1808,
+          "runtime": "2 ms",
+          "runtimePct": 94.5459,
+          "submissionId": 2225987136,
+          "ts": 1798381590000
+        }
+      ],
+      "tags": [
+        "Two Pointers",
+        "String",
+        "Dynamic Programming"
+      ],
+      "title": "Palindromic Substrings"
+    },
     "permutation-in-string": {
       "difficulty": "Medium",
       "firstSolved": 1798277719000,
@@ -1596,23 +1629,22 @@
       ],
       "title": "Valid Palindrome"
     },
-    "palindromic-substrings": {
-      "id": "647",
-      "title": "Palindromic Substrings",
-      "slug": "palindromic-substrings",
-      "difficulty": "Medium",
+    "binary-search": {
+      "id": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "difficulty": "Easy",
       "tags": [
-        "Two Pointers",
-        "String",
-        "Dynamic Programming"
+        "Array",
+        "Binary Search"
       ],
-      "path": "0647-palindromic-substrings",
-      "firstSolved": 1798381590000,
-      "lastSolved": 1798381590000,
+      "path": "0704-binary-search",
+      "firstSolved": 1798383219000,
+      "lastSolved": 1798383219000,
       "langs": {
         "cpp": {
-          "hash": "22b9aa14a78092d4edc6880e1f9d6fa9b5949e647df1d7026b82a89b2d062230",
-          "file": "palindromic-substrings.cpp",
+          "hash": "9b18a1488b91a831e6e9989fa52cbbcb689821da4951e42688b090659c1592c7",
+          "file": "binary-search.cpp",
           "label": "C++"
         }
       },
@@ -1620,12 +1652,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "2 ms",
-          "memory": "8.5 MB",
-          "runtimePct": 94.5459,
-          "memoryPct": 84.1808,
-          "ts": 1798381590000,
-          "submissionId": 2225987136
+          "runtime": "31 ms",
+          "memory": "31.2 MB",
+          "runtimePct": 0.056099999999997055,
+          "memoryPct": 49.969799999999985,
+          "ts": 1798383219000,
+          "submissionId": 2226004260
         }
       ]
     }
@@ -1639,6 +1671,6 @@
     "2026-12-23": 7,
     "2026-12-24": 15,
     "2026-12-26": 1,
-    "2026-12-27": 3
+    "2026-12-27": 4
   }
 }
