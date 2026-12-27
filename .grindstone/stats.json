@@ -1095,6 +1095,44 @@
       ],
       "title": "Removing Minimum and Maximum From Array"
     },
+    "repeated-dna-sequences": {
+      "difficulty": "Medium",
+      "firstSolved": 1798381201000,
+      "id": "187",
+      "langs": {
+        "cpp": {
+          "file": "repeated-dna-sequences.cpp",
+          "hash": "7239950b1f9a031b1e5d8c4242d4ea11cbed4adcb7088cc6563ebe0f1916055a",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798381201000,
+      "path": "0187-repeated-dna-sequences",
+      "slug": "repeated-dna-sequences",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "375.3 MB",
+          "memoryPct": 78.13799999999966,
+          "runtime": "1477 ms",
+          "runtimePct": 44.63159999999933,
+          "submissionId": 2225982957,
+          "ts": 1798381201000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Bit Manipulation",
+        "Sliding Window",
+        "Rolling Hash",
+        "Hash Function",
+        "Z Algorithm",
+        "Boyer–Moore String-Search Algorithm"
+      ],
+      "title": "Repeated DNA Sequences"
+    },
     "reverse-string": {
       "difficulty": "Easy",
       "firstSolved": 1798098920000,
@@ -1558,28 +1596,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "repeated-dna-sequences": {
-      "id": "187",
-      "title": "Repeated DNA Sequences",
-      "slug": "repeated-dna-sequences",
+    "palindromic-substrings": {
+      "id": "647",
+      "title": "Palindromic Substrings",
+      "slug": "palindromic-substrings",
       "difficulty": "Medium",
       "tags": [
-        "Hash Table",
+        "Two Pointers",
         "String",
-        "Bit Manipulation",
-        "Sliding Window",
-        "Rolling Hash",
-        "Hash Function",
-        "Z Algorithm",
-        "Boyer–Moore String-Search Algorithm"
+        "Dynamic Programming"
       ],
-      "path": "0187-repeated-dna-sequences",
-      "firstSolved": 1798381201000,
-      "lastSolved": 1798381201000,
+      "path": "0647-palindromic-substrings",
+      "firstSolved": 1798381590000,
+      "lastSolved": 1798381590000,
       "langs": {
         "cpp": {
-          "hash": "7239950b1f9a031b1e5d8c4242d4ea11cbed4adcb7088cc6563ebe0f1916055a",
-          "file": "repeated-dna-sequences.cpp",
+          "hash": "22b9aa14a78092d4edc6880e1f9d6fa9b5949e647df1d7026b82a89b2d062230",
+          "file": "palindromic-substrings.cpp",
           "label": "C++"
         }
       },
@@ -1587,12 +1620,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "1477 ms",
-          "memory": "375.3 MB",
-          "runtimePct": 44.63159999999933,
-          "memoryPct": 78.13799999999966,
-          "ts": 1798381201000,
-          "submissionId": 2225982957
+          "runtime": "2 ms",
+          "memory": "8.5 MB",
+          "runtimePct": 94.5459,
+          "memoryPct": 84.1808,
+          "ts": 1798381590000,
+          "submissionId": 2225987136
         }
       ]
     }
@@ -1606,6 +1639,6 @@
     "2026-12-23": 7,
     "2026-12-24": 15,
     "2026-12-26": 1,
-    "2026-12-27": 2
+    "2026-12-27": 3
   }
 }
