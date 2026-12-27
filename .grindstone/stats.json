@@ -98,6 +98,38 @@
       ],
       "title": "Best Time to Buy and Sell Stock II"
     },
+    "binary-search": {
+      "difficulty": "Easy",
+      "firstSolved": 1798383219000,
+      "id": "704",
+      "langs": {
+        "cpp": {
+          "file": "binary-search.cpp",
+          "hash": "9b18a1488b91a831e6e9989fa52cbbcb689821da4951e42688b090659c1592c7",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798383219000,
+      "path": "0704-binary-search",
+      "slug": "binary-search",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "31.2 MB",
+          "memoryPct": 49.969799999999985,
+          "runtime": "31 ms",
+          "runtimePct": 0.056099999999997055,
+          "submissionId": 2226004260,
+          "ts": 1798383219000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search"
+      ],
+      "title": "Binary Search"
+    },
     "concatenation-of-array": {
       "difficulty": "Easy",
       "firstSolved": 1797519587000,
@@ -1629,22 +1661,23 @@
       ],
       "title": "Valid Palindrome"
     },
-    "binary-search": {
-      "id": "704",
-      "title": "Binary Search",
-      "slug": "binary-search",
-      "difficulty": "Easy",
+    "search-a-2d-matrix": {
+      "id": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "difficulty": "Medium",
       "tags": [
         "Array",
-        "Binary Search"
+        "Binary Search",
+        "Matrix"
       ],
-      "path": "0704-binary-search",
-      "firstSolved": 1798383219000,
-      "lastSolved": 1798383219000,
+      "path": "0074-search-a-2d-matrix",
+      "firstSolved": 1798386096000,
+      "lastSolved": 1798386096000,
       "langs": {
         "cpp": {
-          "hash": "9b18a1488b91a831e6e9989fa52cbbcb689821da4951e42688b090659c1592c7",
-          "file": "binary-search.cpp",
+          "hash": "d50d74e77403c026b9dfb3b6f3e72b4f0948c98efd2d60f56822c4fc50513b19",
+          "file": "search-a-2d-matrix.cpp",
           "label": "C++"
         }
       },
@@ -1652,12 +1685,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "31 ms",
-          "memory": "31.2 MB",
-          "runtimePct": 0.056099999999997055,
-          "memoryPct": 49.969799999999985,
-          "ts": 1798383219000,
-          "submissionId": 2226004260
+          "runtime": "0 ms",
+          "memory": "13.3 MB",
+          "runtimePct": 100,
+          "memoryPct": 22.991699999999987,
+          "ts": 1798386096000,
+          "submissionId": 2226034707
         }
       ]
     }
@@ -1671,6 +1704,6 @@
     "2026-12-23": 7,
     "2026-12-24": 15,
     "2026-12-26": 1,
-    "2026-12-27": 4
+    "2026-12-27": 5
   }
 }
