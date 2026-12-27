@@ -897,6 +897,40 @@
       ],
       "title": "Move Zeroes"
     },
+    "permutation-in-string": {
+      "difficulty": "Medium",
+      "firstSolved": 1798277719000,
+      "id": "567",
+      "langs": {
+        "cpp": {
+          "file": "permutation-in-string.cpp",
+          "hash": "6cd6db34ec887513a8643194e3d5b5167cf4bb118c6b62e7f1eeb25398f8be82",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798277719000,
+      "path": "0567-permutation-in-string",
+      "slug": "permutation-in-string",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "9.9 MB",
+          "memoryPct": 52.548100000000005,
+          "runtime": "211 ms",
+          "runtimePct": 13.401799999999962,
+          "submissionId": 2225079223,
+          "ts": 1798277719000
+        }
+      ],
+      "tags": [
+        "Hash Table",
+        "Two Pointers",
+        "String",
+        "Sliding Window"
+      ],
+      "title": "Permutation in String"
+    },
     "product-of-array-except-self": {
       "difficulty": "Medium",
       "firstSolved": 1797754952000,
@@ -1488,24 +1522,26 @@
       ],
       "title": "Valid Palindrome"
     },
-    "permutation-in-string": {
-      "id": "567",
-      "title": "Permutation in String",
-      "slug": "permutation-in-string",
-      "difficulty": "Medium",
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "id": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
       "tags": [
-        "Hash Table",
         "Two Pointers",
         "String",
-        "Sliding Window"
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm",
+        "Boyer–Moore String-Search Algorithm"
       ],
-      "path": "0567-permutation-in-string",
-      "firstSolved": 1798277719000,
-      "lastSolved": 1798277719000,
+      "path": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "firstSolved": 1798380543000,
+      "lastSolved": 1798380543000,
       "langs": {
         "cpp": {
-          "hash": "6cd6db34ec887513a8643194e3d5b5167cf4bb118c6b62e7f1eeb25398f8be82",
-          "file": "permutation-in-string.cpp",
+          "hash": "63bd49c962af5427c01966809a1e1e14a1d0d9f3771e5ff569366b70cfb93669",
+          "file": "find-the-index-of-the-first-occurrence-in-a-string.cpp",
           "label": "C++"
         }
       },
@@ -1513,12 +1549,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "211 ms",
-          "memory": "9.9 MB",
-          "runtimePct": 13.401799999999962,
-          "memoryPct": 52.548100000000005,
-          "ts": 1798277719000,
-          "submissionId": 2225079223
+          "runtime": "0 ms",
+          "memory": "9.2 MB",
+          "runtimePct": 100,
+          "memoryPct": 17.14460000000002,
+          "ts": 1798380543000,
+          "submissionId": 2225975820
         }
       ]
     }
@@ -1531,6 +1567,7 @@
     "2026-12-22": 3,
     "2026-12-23": 7,
     "2026-12-24": 15,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2026-12-27": 1
   }
 }
