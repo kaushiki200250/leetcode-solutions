@@ -1327,6 +1327,39 @@
       ],
       "title": "Running Sum of 1d Array"
     },
+    "search-a-2d-matrix": {
+      "difficulty": "Medium",
+      "firstSolved": 1798386096000,
+      "id": "74",
+      "langs": {
+        "cpp": {
+          "file": "search-a-2d-matrix.cpp",
+          "hash": "d50d74e77403c026b9dfb3b6f3e72b4f0948c98efd2d60f56822c4fc50513b19",
+          "label": "C++"
+        }
+      },
+      "lastSolved": 1798386096000,
+      "path": "0074-search-a-2d-matrix",
+      "slug": "search-a-2d-matrix",
+      "submissions": [
+        {
+          "label": "C++",
+          "lang": "cpp",
+          "memory": "13.3 MB",
+          "memoryPct": 22.991699999999987,
+          "runtime": "0 ms",
+          "runtimePct": 100,
+          "submissionId": 2226034707,
+          "ts": 1798386096000
+        }
+      ],
+      "tags": [
+        "Array",
+        "Binary Search",
+        "Matrix"
+      ],
+      "title": "Search a 2D Matrix"
+    },
     "search-in-rotated-sorted-array": {
       "difficulty": "Medium",
       "firstSolved": 1797587267000,
@@ -1661,23 +1694,24 @@
       ],
       "title": "Valid Palindrome"
     },
-    "search-a-2d-matrix": {
-      "id": "74",
-      "title": "Search a 2D Matrix",
-      "slug": "search-a-2d-matrix",
-      "difficulty": "Medium",
+    "repeated-substring-pattern": {
+      "id": "459",
+      "title": "Repeated Substring Pattern",
+      "slug": "repeated-substring-pattern",
+      "difficulty": "Easy",
       "tags": [
-        "Array",
-        "Binary Search",
-        "Matrix"
+        "String",
+        "String Matching",
+        "Z Algorithm",
+        "Knuth–Morris–Pratt Algorithm"
       ],
-      "path": "0074-search-a-2d-matrix",
-      "firstSolved": 1798386096000,
-      "lastSolved": 1798386096000,
+      "path": "0459-repeated-substring-pattern",
+      "firstSolved": 1798530259000,
+      "lastSolved": 1798530259000,
       "langs": {
         "cpp": {
-          "hash": "d50d74e77403c026b9dfb3b6f3e72b4f0948c98efd2d60f56822c4fc50513b19",
-          "file": "search-a-2d-matrix.cpp",
+          "hash": "a740bc2b90d54b2b3c3e85d2562aa52b08258074b0e29b48579252fd207e77f6",
+          "file": "repeated-substring-pattern.cpp",
           "label": "C++"
         }
       },
@@ -1685,12 +1719,12 @@
         {
           "lang": "cpp",
           "label": "C++",
-          "runtime": "0 ms",
-          "memory": "13.3 MB",
-          "runtimePct": 100,
-          "memoryPct": 22.991699999999987,
-          "ts": 1798386096000,
-          "submissionId": 2226034707
+          "runtime": "7 ms",
+          "memory": "15.1 MB",
+          "runtimePct": 61.9934,
+          "memoryPct": 66.26560000000002,
+          "ts": 1798530259000,
+          "submissionId": 2227218883
         }
       ]
     }
@@ -1704,6 +1738,7 @@
     "2026-12-23": 7,
     "2026-12-24": 15,
     "2026-12-26": 1,
-    "2026-12-27": 5
+    "2026-12-27": 5,
+    "2026-12-29": 1
   }
 }
